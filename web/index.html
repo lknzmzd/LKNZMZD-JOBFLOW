@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="jobflow-launcher" content="1">
+  <meta name="description" content="Save jobs from your browser, compare each role with your CV and track your applications with JobFlow for Chrome.">
+  <title>JobFlow · Job application tracker for Chrome</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="shell row">
+      <a class="brand" href="#main"><img src="icon.png" width="36" height="36" alt="">JobFlow</a>
+      <span class="by">LKNZMZD</span>
+      <nav aria-label="Main"><a href="#workspace">Workspace</a><a href="#guide">How it works</a><a href="#help">FAQ</a></nav>
+      <button class="btn outline connect" data-launch="connect" aria-pressed="false">{{Plug}}<span>Connect extension</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Job tracker for Chrome</div>
+        <h1>Your job search,<br><em>in one place.</em></h1>
+        <p>Save job posts, compare each role with your CV, and track applications from first click to offer.</p>
+        <div class="actions">
+          <button class="btn primary" data-setup>{{Download}} Get for Chrome</button>
+          <a class="btn outline" href="demo/index.html">{{CirclePlay}} Try live demo</a>
+        </div>
+        <span class="fine">{{ShieldCheck}} No account needed · Saved in your browser</span>
+      </div>
+      <a class="art" href="demo/index.html" aria-label="Explore a sample job in the interactive demo">
+        <img class="flight" src="flight.svg" alt="" width="640" height="455">
+        <div class="ticket">
+          <div class="row"><svg viewBox="0 0 32 44" class="figma" aria-hidden="true"><path fill="#f24e1e" d="M16 1H9a7 7 0 0 0 0 14h7Z"/><path fill="#ff7262" d="M16 1h7a7 7 0 0 1 0 14h-7Z"/><path fill="#a259ff" d="M16 15H9a7 7 0 0 0 0 14h7Z"/><circle fill="#1abcfe" cx="23" cy="22" r="7"/><path fill="#0acf83" d="M16 29H9a7 7 0 1 0 7 7Z"/></svg>
+            <div><b>Product Designer</b><small>Figma · Hybrid</small></div>
+          </div>
+          <div class="row ticket-foot"><b>{{Check}} Applied</b><span>{{ChartNoAxesColumnIncreasing}} 90% match</span></div>
+        </div>
+      </a>
+    </section>
+    <div class="workspace" id="workspace">
+      <section class="shell">
+        <div class="row section-heading"><h2>Workspace</h2><span class="status" role="status">Extension disconnected</span></div>
+        <div class="tiles">
+          <button data-launch="tracker"><i>{{PanelsTopLeft}}</i><span>Job tracker</span>{{ArrowUpRight}}</button>
+          <button data-launch="new"><i>{{Plus}}</i><span>Add job</span>{{ArrowUpRight}}</button>
+          <button data-launch="cv"><i>{{FileUser}}</i><span>My CV</span>{{ArrowUpRight}}</button>
+          <button data-launch="archive"><i>{{Archive}}</i><span>Archive</span>{{ArrowUpRight}}</button>
+          <button data-launch="settings"><i>{{Settings}}</i><span>Settings</span>{{ArrowUpRight}}</button>
+        </div>
+        <div class="links row">
+          <b>Find jobs</b><a href="https://www.linkedin.com/jobs/" target="_blank" rel="noreferrer">LinkedIn {{ArrowUpRight}}</a>
+          <a href="https://www.indeed.com/" target="_blank" rel="noreferrer">Indeed {{ArrowUpRight}}</a>
+          <a href="https://career.lknzmzd.com/#overview" target="_blank" rel="noreferrer">{{BriefcaseBusiness}} Career Manager {{ArrowUpRight}}</a>
+        </div>
+      </section>
+    </div>
+    <section id="guide" class="shell guide">
+      <div class="eyebrow"><span></span> How it works</div>
+      <h2>From job post to interview</h2>
+      <div class="steps">
+        <article><i>{{Bookmark}}</i><h3>Save a posting</h3><p>Open a role on a job board or company site. Click the pinned JobFlow icon, review the details and choose <strong>Save job</strong>.</p></article>
+        <article><i>{{FileSearch}}</i><h3>Compare your CV</h3><p>Paste your CV, choose a file or import from Career Manager. Click a skill to see which words matched and what you might have missed.</p></article>
+        <article><i>{{CalendarCheck}}</i><h3>Plan the next step</h3><p>Move cards from Saved to Applied, Interview or Offer. Add a follow-up date or prepare a goal to review in Career Manager.</p></article>
+      </div>
+    </section>
+    <section class="shell help" id="help">
+      <div><h2>Common questions</h2><a href="https://github.com/lknzmzd/LKNZMZD-JOBFLOW/issues" target="_blank" rel="noreferrer">Get help on GitHub {{ArrowUpRight}}</a></div>
+      <div>
+        <details><summary>How do I install JobFlow?</summary><p>Use Chrome 130 or later on desktop. Download the ZIP, extract it, then load the folder in Developer mode. <button data-setup>See installation steps</button></p></details>
+        <details id="connection"><summary>How do the website buttons work?</summary><p>After installation, reload this page and select <strong>Connect extension</strong>. The buttons open the corresponding screens in Chrome. Select <strong>Disconnect</strong> or reload to end this tab’s connection. If you’re on a preview site, use Website inside the extension.</p></details>
+        <details><summary>Does JobFlow send out applications?</summary><p>You decide where to apply. JobFlow compares keywords and records the stages you choose. A match score measures the share of detected terms present in your CV. It cannot predict an interview.</p></details>
+        <details id="privacy"><summary>Where are my jobs and CV stored?</summary><p>The extension saves them in this Chrome profile. The website receives connection status only. The demo has separate browser storage and starts with fictional examples. Use sample data there. Back up your records in Settings before uninstalling.</p><p>Career Manager access is optional and requested separately. Visiting a website makes a normal request to its host. <a href="https://github.com/lknzmzd/LKNZMZD-JOBFLOW/blob/main/docs/PRIVACY.md">Read the privacy guide {{ArrowUpRight}}</a></p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell row">
+      <a class="brand" href="#main"><img src="icon.png" width="26" height="26" alt="">JobFlow</a>
+      <small>v__VERSION__ · <a href="https://lknzmzd.xyz/">LKNZMZD</a></small>
+      <a href="#privacy" id="privacy-link">Privacy</a>
+      <a href="https://github.com/lknzmzd/LKNZMZD-JOBFLOW/blob/main/docs/CLOUDFLARE.md">Cloudflare guide {{ArrowUpRight}}</a>
+      <a href="https://github.com/lknzmzd/LKNZMZD-JOBFLOW">GitHub {{ArrowUpRight}}</a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="dialog-title">
+    <button class="close" aria-label="Close">{{X}}</button>
+    <i>{{Puzzle}}</i>
+    <h2 id="dialog-title">Get JobFlow for Chrome</h2>
+    <p id="reason"></p>
+    <div id="installation">
+      <ol>
+        <li><strong>Download and extract the ZIP.</strong> Keep the extracted folder in a permanent location.</li>
+        <li>In desktop Chrome 130 or later, open <button id="copy" title="Copy address">chrome://extensions {{Copy}}</button> and enable <strong>Developer mode</strong>.</li>
+        <li>Choose <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>. Pin JobFlow.</li>
+        <li>On the live site, reload and click <strong>Connect extension</strong>. Offline, open <strong>Website</strong> from the JobFlow popup.</li>
+      </ol>
+      <p class="note">Updating from 1.0? Save a backup first. Replace the files in the original extension folder and click Reload in Chrome.</p>
+      <a class="btn primary" id="download" href="downloads/JobFlow-__VERSION__-Chrome.zip" download>{{Download}} Download Chrome ZIP</a>
+    </div>
+    <div id="pairing" hidden>
+      <p>Allow the buttons in this tab to open JobFlow screens. Your CV, notes and saved jobs stay inside the extension.</p>
+      <button class="btn primary" data-launch="connect">{{Plug}} Connect extension</button>
+    </div>
+  </dialog>
+  <div class="toast" role="status" hidden></div>
+</body>
+</html>

@@ -9,3 +9,4 @@ JobFlow-backup*.json
 JobFlow-*.csv
 .wrangler/
 .dev.vars*
+!release/*.zip
