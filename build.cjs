@@ -150,7 +150,7 @@ function website() {
     target: 'es2022',
   });
   fs.writeFileSync(web + 'site.js', js.outputFiles[0].contents);
-  for (const name of ['flight.svg', 'site.css']) fs.copyFileSync('web/' + name, web + name);
+  for (const name of ['flight.svg', 'site.css', 'robots.txt', 'sitemap.xml']) fs.copyFileSync('web/' + name, web + name);
   fs.copyFileSync(out + 'icons/128.png', web + 'icon.png');
   fs.copyFileSync(out + 'inter.woff2', web + 'inter.woff2');
   fs.copyFileSync(out + 'NOTICES.txt', web + 'NOTICES.txt');

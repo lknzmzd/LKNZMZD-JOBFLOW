@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jobflow.lknzmzd.com/sitemap.xml
